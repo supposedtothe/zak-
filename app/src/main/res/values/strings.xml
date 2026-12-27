@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ZAK DOC PRO</string>
+    <string name="app_subtitle">استوديو المستمسكات والطباعة الاحترافي</string>
+    <string name="privacy_local_badge">معالجة محلية 100% — خصوصية تامة</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_documents">المستمسكات</string>
+    <string name="nav_merge">دمج البطاقات</string>
+    <string name="nav_family">العائلة</string>
+    <string name="nav_id_photo">صور شخصية</string>
+    <string name="nav_print">الطباعة</string>
+    <string name="nav_enhance">تحسين الصور</string>
+    <string name="nav_export">التصدير والحفظ</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_back_home">العودة للرئيسية</string>
+    <string name="action_upload_image">رفع صورة</string>
+    <string name="action_camera">التقاط بكاميرا</string>
+    <string name="action_demo_sample">نموذج تجريبي</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_redo">إعادة</string>
+    <string name="action_print">طباعة مباشرة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_export">تصدير</string>
+    <string name="cd_open_menu">فتح القائمة الجانبية</string>
+    <string name="cd_navigate_back">رجوع</string>
+    <string name="cd_hero_banner">واجهة استوديو ZAK DOC PRO لتجهيز المستمسكات والطباعة</string>
+    <string name="cd_empty_projects">لا توجد مشاريع محفوظة بعد</string>
+    <string name="cd_document_preview">معاينة المستند</string>
+    <string name="cd_undo">تراجع عن التعديل الأخير</string>
+    <string name="cd_redo">إعادة التعديل</string>
+    <string name="cd_rotate">تدوير 90 درجة</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_duplicate">تكرار</string>
+    <string name="cd_add_member">إضافة فرد عائلة جديد</string>
+    <string name="cd_add_document">إضافة مستمسك</string>
+</resources>

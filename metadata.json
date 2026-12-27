@@ -1,0 +1,6 @@
+{
+  "name": "ZAK DOC PRO",
+  "description": "نظام تجهيز المستمسكات العراقية ودمج البطاقات واستوديو الصور الشخصية والطباعة الاحترافية محلياً بخصوصية كاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
